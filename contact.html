@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Car - Boadi Rentals</title>
+    <meta name="description" content="Book a Boadi Rentals car in Kumasi or Accra. Tell us what you need and when. We confirm within one working hour, 8am to 6pm daily.">
+    <meta property="og:title" content="Book a Car - Boadi Rentals">
+    <meta property="og:description" content="Book a Boadi Rentals car in Kumasi or Accra. Tell us what you need and when. We confirm within one working hour, 8am to 6pm daily.">
+    <meta property="og:image" content="images/toyota-rav4.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="nav">
+      <div class="wrap">
+        <a class="logo" href="index.html"><span>Boadi</span> Rentals</a>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fleet.html">Fleet</a></li>
+            <li><a class="btn btn-gold" href="contact.html" aria-current="page">Book a car</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <section class="page-head">
+        <div class="wrap">
+          <h1>Tell us when.</h1>
+          <p class="lede">Tell us what you need and when. We confirm within one working hour, 8am to 6pm daily.</p>
+        </div>
+      </section>
+      <div class="wrap book-wrap">
+        <div class="book">
+          <section class="panel">
+            <h2>Booking request</h2>
+            <p>Sending this opens your email app with the details filled in. If that does not work on your device, email <a href="mailto:bookings@boadirentals.com">bookings@boadirentals.com</a> or call / WhatsApp <a href="tel:+233550000000">+233&nbsp;55&nbsp;000&nbsp;0000</a>.</p>
+            <form id="booking-form" class="form" action="mailto:bookings@boadirentals.com" method="get">
+              <div class="field">
+                <label for="name">Full name</label>
+                <input id="name" name="Name" type="text" required autocomplete="name">
+              </div>
+              <div class="field">
+                <label for="phone">Phone or WhatsApp</label>
+                <input id="phone" name="Phone" type="tel" required autocomplete="tel" placeholder="+233">
+              </div>
+              <div class="field">
+                <label for="city">Pickup city</label>
+                <select id="city" name="City">
+                  <option>Kumasi</option>
+                  <option>Accra</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="car">Vehicle</label>
+                <select id="car" name="Vehicle">
+                  <optgroup label="Sedans and small cars">
+                    <option>Toyota Corolla</option>
+                    <option>Hyundai Elantra</option>
+                    <option>Nissan Sunny</option>
+                  </optgroup>
+                  <optgroup label="SUVs and crossovers">
+                    <option>Toyota RAV4</option>
+                    <option>Mitsubishi Outlander</option>
+                    <option>Toyota Land Cruiser</option>
+                  </optgroup>
+                  <optgroup label="Vans and group travel">
+                    <option>Toyota HiAce 14-seater</option>
+                    <option>Mercedes Sprinter 19-seater</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div class="field">
+                <label for="from">Pickup date</label>
+                <input id="from" name="Pickup" type="date" required>
+              </div>
+              <div class="field">
+                <label for="to">Return date</label>
+                <input id="to" name="Return" type="date" required>
+              </div>
+              <fieldset class="field full">
+                <legend>How do you want to travel?</legend>
+                <div class="seg">
+                  <label><input type="radio" name="Driver" value="Self-drive" checked> Self-drive</label>
+                  <label><input type="radio" name="Driver" value="With driver"> With a driver</label>
+                </div>
+              </fieldset>
+              <div class="field full">
+                <label for="notes">Notes</label>
+                <textarea id="notes" name="Notes" rows="4" placeholder="Airport pickup, child seat, anything else"></textarea>
+              </div>
+              <button class="btn btn-gold" type="submit">Send booking request →</button>
+              <p class="form-hint">We reply within one working hour, 8am to 6pm daily. This form opens your email app. It does not send the request by itself.</p>
+            </form>
+          </section>
+          <aside class="contacts">
+            <div class="contact">
+              <b>Call or WhatsApp</b>
+              <a href="tel:+233550000000">+233&nbsp;55&nbsp;000&nbsp;0000</a><br>
+              <span>Answered 8am to 6pm, every day</span>
+            </div>
+            <div class="contact">
+              <b>Email</b>
+              <a href="mailto:bookings@boadirentals.com">bookings@boadirentals.com</a><br>
+              <span>Reply within one working hour</span>
+            </div>
+            <div class="contact">
+              <b>Office, Kumasi</b>
+              <span>12 Airport Road, Boadi. Free parking while you sort paperwork.</span>
+            </div>
+            <div class="contact">
+              <b>Office, Accra</b>
+              <span>Spintex Road, opposite the fuel station. By appointment.</span>
+            </div>
+            <img class="contact-img" src="images/car-keys.jpg" width="1200" height="900" alt="A hand holding out a car key fob, ready to hand it over" loading="lazy">
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="wrap">
+        <div>
+          <div>© 2026 Boadi Rentals · Kumasi · Accra · +233&nbsp;55&nbsp;000&nbsp;0000</div>
+          <p class="credits">Photos: Guillaume Meurice, Sahil Singh, Toàn Đỗ Công, Stephen Andrews, Toms Svilans, Jackson Jacob, Hape Monaheng, Eduardo Valdes and Negative Space, via Pexels.</p>
+        </div>
+        <a href="contact.html">Book a car →</a>
+      </div>
+    </footer>
+    <script src="booking.js"></script>
+  </body>
+</html>
